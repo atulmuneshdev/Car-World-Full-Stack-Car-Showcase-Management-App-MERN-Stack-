@@ -1,0 +1,139 @@
+@import "tailwindcss";
+
+@layer utilities {
+  @keyframes slideInLeft {
+    0% {
+      opacity: 0;
+      transform: translateX(-12%);
+    }
+    100% {
+      opacity: 1;
+      transform: translateX(0);
+    }
+  }
+
+  @keyframes slideInRight {
+    0% {
+      opacity: 0;
+      transform: translateX(12%);
+    }
+    100% {
+      opacity: 1;
+      transform: translateX(0);
+    }
+  }
+
+  /* Inputs */
+  .animate-input {
+    animation: slideInLeft 0.45s cubic-bezier(0.4, 0, 0.2, 1) forwards;
+  }
+
+  /* Divider line */
+  .line {
+    animation: slideInLeft 2.5s ease-out forwards;
+  }
+
+  /* Left image */
+  .boximg {
+    animation: slideInRight 2.5s ease-in-out forwards;
+  }
+
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+}
+
+/* rotate gear  */
+
+/* Always rotate from center */
+.rotate-base {
+  transform-origin: center;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+}
+
+/* Clockwise */
+.rotate-cw {
+  animation-name: rotateCW;
+  animation-duration: 9s;
+}
+
+/* Counter Clockwise */
+.rotate-ccw {
+  animation-name: rotateCCW;
+  animation-duration: 9s;
+}
+
+/* Keyframes */
+@keyframes rotateCW {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes rotateCCW {
+  from {
+    transform: rotate(360deg);
+  }
+  to {
+    transform: rotate(0deg);
+  }
+}
+
+.rotate-base1 {
+  transform-origin: center;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+}
+
+/* Clockwise */
+.rotate-cw1 {
+  animation-name: rotateCW1;
+  animation-duration: 24s;
+}
+
+/* Counter Clockwise */
+.rotate-ccw1 {
+  animation-name: rotateCCW1;
+  animation-duration: 24s;
+}
+
+/* Keyframes */
+@keyframes rotateCW1 {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes rotateCCW1 {
+  from {
+    transform: rotate(360deg);
+  }
+  to {
+    transform: rotate(0deg);
+  }
+}
+
+/* end */
+
+/*  */
+
+/* Hide scrollbar but allow scrolling */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;  /* IE and Edge */
+  scrollbar-width: none;     /* Firefox */
+}
